@@ -34,5 +34,9 @@ describe("Fizzbuzz", () => {
 
     it("Deberia generar toda la secuencia de numeros y clasificarlos correctamente dado el numero 5 por el usuario", () => {
         expect(convertirFizzBuzz(5)).toEqual(["1", "2", "Fizz", "4", "Buzz"]);
-    })
+    });
+
+    it("Deberia generar toda la secuencia de numeros y clasificarlos correctamente dado cualquier numero ingresado por el usuario desde teclado", () => {
+        expect(convertirFizzBuzz(10)).toEqual(["1", "2", "Fizz", "4", "Buzz", "Fizz", "7", "8", "Fizz", "Buzz"]);
+    });
 })

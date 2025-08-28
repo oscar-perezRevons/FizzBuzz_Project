@@ -133,12 +133,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "5ee366869108567e415d3d4f5815b469138ff56c",
     "author": "oscar-perezRevons",
     "commit": {
       "date": "2025-08-28T10:38:54.000Z",
       "message": "Feat: Genera toda la secuencia de numeros y los clasifica dado el numero 5",
-      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/5ee366869108567e415d3d4f5815b469138ff56c"
     },
     "stats": {
       "total": 29,
@@ -148,6 +148,25 @@
     },
     "coverage": 90.91,
     "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "oscar-perezRevons",
+    "commit": {
+      "date": "2025-08-28T10:39:51.000Z",
+      "message": "Feat: Genera toda la secuencia de numeros y los clasifica dado un numero cualquiera",
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+    },
+    "stats": {
+      "total": 8,
+      "additions": 6,
+      "deletions": 2,
+      "date": "2025-08-28"
+    },
+    "coverage": 90.91,
+    "test_count": 2,
     "failed_tests": 0,
     "conclusion": "success"
   }
