@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "3b40f57f25116c9e31d488aa6c0243de720c82f4",
     "author": "oscar-perezRevons",
     "commit": {
       "date": "2025-08-28T10:21:24.000Z",
       "message": "Feat: Convierte un numero que no es multiplo de 3 ni 5",
-      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/3b40f57f25116c9e31d488aa6c0243de720c82f4"
     },
     "stats": {
       "total": 2172,
@@ -15,6 +15,25 @@
     },
     "coverage": 100,
     "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "oscar-perezRevons",
+    "commit": {
+      "date": "2025-08-28T10:25:48.000Z",
+      "message": "Feat: Convierte el numero 3 a Fizz",
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+    },
+    "stats": {
+      "total": 11,
+      "additions": 11,
+      "deletions": 0,
+      "date": "2025-08-28"
+    },
+    "coverage": 100,
+    "test_count": 3,
     "failed_tests": 0,
     "conclusion": "success"
   }

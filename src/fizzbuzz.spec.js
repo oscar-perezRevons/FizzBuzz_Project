@@ -3,4 +3,12 @@ describe("Fizzbuzz", () => {
     it("Deberia convertir un numero que no es multiplo de 3 ni 5", () => {
         expect(convertirFizzBuzz(1)).toEqual("1");
     });
+
+    it("Deberia convertir culquier numero que no es multiplo de 3 ni 5", () => {
+        expect(convertirFizzBuzz(8)).toEqual("8");
+    });
+
+    it("Deberia convertit el numero 3 a Fizz", () => {
+        expect(convertirFizzBuzz(3)).toEqual("Fizz");
+    });
 })
