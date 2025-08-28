@@ -1,15 +1,8 @@
-import sumar from "./sumador";
+import convertirFizzBuzz from "./fizzbuzz.js";
 
-const first = document.querySelector("#primer-numero");
-const second = document.querySelector("#segundo-numero");
-const form = document.querySelector("#sumar-form");
-const div = document.querySelector("#resultado-div");
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-
-  const firstNumber = Number.parseInt(first.value);
-  const secondNumber = Number.parseInt(second.value);
-
-  div.innerHTML = "<p>" + sumar(firstNumber, secondNumber) + "</p>";
+document.getElementById('fizzbuzz-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    const numero = Number(document.getElementById('fizzbuzz-numero').value);
+    const resultado = convertirFizzBuzz(numero);
+    document.getElementById('fizzbuzz-resultado').textContent = resultado.join(', ');
 });

@@ -1,4 +1,4 @@
-function convertirFizzBuzz(n){
+export default function convertirFizzBuzz(n){
   const vectorResultante = [];
   for (let indice = 1; indice <= n; indice++){
     if (indice % 3 === 0 && indice % 5 === 0){
@@ -14,4 +14,3 @@ function convertirFizzBuzz(n){
   }
   return vectorResultante;
 }
-export default convertirFizzBuzz;
