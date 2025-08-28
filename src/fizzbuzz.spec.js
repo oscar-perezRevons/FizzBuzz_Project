@@ -15,4 +15,8 @@ describe("Fizzbuzz", () => {
     it("Deberia convertit un numero multiplo de 3 a Fizz", () => {
         expect(convertirFizzBuzz(3)).toEqual("Fizz");
     });
+
+    it("Deberia convertir el numero 5 a Buzz", () => {
+        expect(convertirFizzBuzz(5)).toEqual("Buzz");
+    });
 })
