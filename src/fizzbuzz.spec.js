@@ -1,6 +1,6 @@
 import convertirFizzBuzz from "./fizzbuzz";
 describe("Fizzbuzz", () => {
-    it("Deberia convertir un numero que no es multiplo de 3 ni 5", () => {
+    /*it("Deberia convertir un numero que no es multiplo de 3 ni 5", () => {
         expect(convertirFizzBuzz(1)).toEqual("1");
     });
 
@@ -30,5 +30,9 @@ describe("Fizzbuzz", () => {
 
     it("Deberia convertir un nummero cualquiera a FizzBuzz si este numero es multiplo de los numeros 3 y 5", () => {
         expect(convertirFizzBuzz(15)).toEqual("FizzBuzz");
-    });
+    });*/
+
+    it("Deberia generar toda la secuencia de numeros y clasificarlos correctamente dado el numero 5 por el usuario", () => {
+        expect(convertirFizzBuzz(5)).toEqual(["1", "2", "Fizz", "4", "Buzz"]);
+    })
 })

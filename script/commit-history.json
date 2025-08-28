@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "f3b0f18015e6e6871ffa69b0203c340627160430",
     "author": "oscar-perezRevons",
     "commit": {
       "date": "2025-08-28T10:33:23.000Z",
       "message": "Feat: Convierte un numero cualquiera a FizzBuzz si este numero es multiplo de 3 y 5",
-      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/f3b0f18015e6e6871ffa69b0203c340627160430"
     },
     "stats": {
       "total": 10,
@@ -129,6 +129,25 @@
     },
     "coverage": 100,
     "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "oscar-perezRevons",
+    "commit": {
+      "date": "2025-08-28T10:38:54.000Z",
+      "message": "Feat: Genera toda la secuencia de numeros y los clasifica dado el numero 5",
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+    },
+    "stats": {
+      "total": 29,
+      "additions": 19,
+      "deletions": 10,
+      "date": "2025-08-28"
+    },
+    "coverage": 90.91,
+    "test_count": 1,
     "failed_tests": 0,
     "conclusion": "success"
   }

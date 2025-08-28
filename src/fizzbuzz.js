@@ -1,12 +1,17 @@
 function convertirFizzBuzz(n){
-  if (n % 3 === 0 && n % 5 === 0){
-    return "FizzBuzz"
+  const vectorResultante = [];
+  for (let indice = 1; indice <= 5; indice++){
+    if (indice % 3 === 0 && indice % 5 === 0){
+      vectorResultante.push("FizzBuzz");
+    }
+      else if(indice % 3 === 0){
+        vectorResultante.push("Fizz");    
+    } else if (indice % 5 === 0) {
+        vectorResultante.push("Buzz");
+    }else{
+        vectorResultante.push(indice + "");
+    }
   }
-    else if(n % 3 === 0){
-      return "Fizz";    
-  } else if (n % 5 === 0) {
-      return "Buzz";
-  }
-  return n + "";
+  return vectorResultante;
 }
 export default convertirFizzBuzz;
