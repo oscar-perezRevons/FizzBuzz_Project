@@ -22,9 +22,13 @@ describe("Fizzbuzz", () => {
 
     it("Deberia convertir un numero multiplo de 5 a Buzz", () => {
         expect(convertirFizzBuzz(5)).toEqual("Buzz");
-    })
+    });
 
     it("Deberia convertir el numero 15 a FizzBuzz porque es multiplo de los numeros 3 y 5", () => {
         expect(convertirFizzBuzz(15)).toEqual("FizzBuzz");
-    })
+    });
+
+    it("Deberia convertir un nummero cualquiera a FizzBuzz si este numero es multiplo de los numeros 3 y 5", () => {
+        expect(convertirFizzBuzz(15)).toEqual("FizzBuzz");
+    });
 })
