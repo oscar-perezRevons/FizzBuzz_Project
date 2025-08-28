@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "oscar-perezRevons",
+    "commit": {
+      "date": "2025-08-28T10:21:24.000Z",
+      "message": "Feat: Convierte un numero que no es multiplo de 3 ni 5",
+      "url": "https://github.com/oscar-perezRevons/FizzBuzz_Project/commit/HEAD"
+    },
+    "stats": {
+      "total": 2172,
+      "additions": 1096,
+      "deletions": 1076,
+      "date": "2025-08-28"
+    },
+    "coverage": 100,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]
